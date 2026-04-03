@@ -208,6 +208,13 @@ df = pd.read_csv('apple_products_dataset_100k.csv')
 print(df.describe())
 print(df.groupby('category')['price'].mean())
 ```
+## 📊 Sample Dataset
+
+Due to file size limitations, the full dataset is not included.
+
+You can:
+- Generate synthetic data
+- Or use your own dataset
 
 ---
 
